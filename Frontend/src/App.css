@@ -1,0 +1,463 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* =========================
+   RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  overflow: hidden;
+  font-family: "Poppins", sans-serif;
+}
+
+
+/* =========================
+   LOGIN CONTAINER
+========================= */
+
+.login-container {
+  width: 100vw;
+  height: 100vh;
+
+  display: flex;
+
+  overflow: hidden;
+}
+
+
+/* =========================
+   GAMBAR KIRI
+========================= */
+
+.login-image-section {
+  width: 50%;
+  height: 100vh;
+
+  position: relative;
+
+  overflow: hidden;
+}
+
+.login-full-image {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+  object-position: center;
+}
+
+
+/* =========================
+   OVERLAY GAMBAR
+========================= */
+
+.login-image-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background: linear-gradient(
+    to top,
+    rgba(0, 0, 0, 0.55),
+    rgba(0, 0, 0, 0.05) 55%,
+    transparent
+  );
+}
+
+
+/* =========================
+   TEXT DI GAMBAR
+========================= */
+
+.login-image-content {
+  position: absolute;
+
+  left: 45px;
+  bottom: 45px;
+
+  z-index: 2;
+
+  color: white;
+}
+
+.login-image-content h1 {
+  margin-bottom: 8px;
+
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.login-image-content p {
+  font-size: 13px;
+  font-weight: 300;
+
+  opacity: 0.9;
+}
+
+
+/* =========================
+   BAGIAN LOGIN KANAN
+========================= */
+
+.login-form-section {
+  width: 50%;
+  height: 100vh;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px;
+
+  /* WARNA BACKGROUND REFERENSI */
+  background: linear-gradient(
+    135deg,
+    #F1F1EF 0%,
+    #DDE9E0 35%,
+    #8FBC9B 70%,
+    #3C8D51 100%
+  );
+}
+
+
+/* =========================
+   LOGIN CARD
+========================= */
+
+.login-card {
+  width: 100%;
+  max-width: 420px;
+
+  padding: 42px;
+
+  /* PUTIH 50% */
+  background: rgba(255, 255, 255, 0.50);
+
+  /* BLUR 15PX */
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+
+  border: 1px solid rgba(255, 255, 255, 0.7);
+
+  border-radius: 24px;
+
+  box-shadow:
+    0 20px 50px rgba(0, 0, 0, 0.12);
+}
+
+
+/* =========================
+   LOGO
+========================= */
+
+.login-logo {
+  width: 58px;
+  height: 58px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  margin-bottom: 20px;
+
+  background: rgba(255, 255, 255, 0.75);
+
+  border-radius: 50%;
+
+  font-size: 28px;
+}
+
+
+/* =========================
+   JUDUL
+========================= */
+
+.login-card h2 {
+  margin-bottom: 8px;
+
+  font-size: 30px;
+  font-weight: 600;
+
+  color: #1f2937;
+}
+
+.login-description {
+  margin-bottom: 30px;
+
+  font-size: 13px;
+  font-weight: 400;
+
+  line-height: 1.6;
+
+  color: #5f6b63;
+}
+
+
+/* =========================
+   INPUT
+========================= */
+
+.input-group {
+  width: 100%;
+
+  margin-bottom: 20px;
+}
+
+.input-group label {
+  display: block;
+
+  margin-bottom: 8px;
+
+  font-size: 13px;
+  font-weight: 500;
+
+  color: #374151;
+}
+
+.input-box {
+  width: 100%;
+  height: 50px;
+
+  display: flex;
+  align-items: center;
+
+  padding: 0 14px;
+
+  background: rgba(255, 255, 255, 0.65);
+
+  border: 1px solid rgba(255, 255, 255, 0.8);
+
+  border-radius: 12px;
+
+  transition: all 0.2s ease;
+}
+
+.input-box:focus-within {
+  border-color: #3C8D51;
+
+  box-shadow:
+    0 0 0 3px rgba(60, 141, 81, 0.12);
+}
+
+
+/* ICON INPUT */
+
+.input-box > span {
+  flex-shrink: 0;
+
+  margin-right: 10px;
+
+  font-size: 15px;
+
+  opacity: 0.6;
+}
+
+
+/* FIELD INPUT */
+
+.input-box input {
+  width: 100%;
+  height: 100%;
+
+  padding: 0;
+
+  border: none;
+  outline: none;
+
+  background: transparent;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 13px;
+
+  color: #1f2937;
+}
+
+.input-box input::placeholder {
+  color: #9ca3af;
+}
+
+
+/* =========================
+   SHOW PASSWORD
+========================= */
+
+.password-toggle {
+  flex-shrink: 0;
+
+  padding: 5px;
+
+  border: none;
+
+  background: transparent;
+
+  cursor: pointer;
+
+  font-size: 15px;
+
+  opacity: 0.65;
+
+  transition: 0.2s;
+}
+
+.password-toggle:hover {
+  opacity: 1;
+}
+
+
+/* =========================
+   ERROR
+========================= */
+
+.login-error {
+  width: 100%;
+
+  padding: 10px 12px;
+
+  margin-bottom: 15px;
+
+  border-radius: 10px;
+
+  background: rgba(220, 38, 38, 0.1);
+
+  color: #b91c1c;
+
+  font-size: 12px;
+}
+
+
+/* =========================
+   LOGIN BUTTON
+========================= */
+
+.login-button {
+  width: 100%;
+  height: 50px;
+
+  border: none;
+
+  border-radius: 12px;
+
+  background: #3C8D51;
+
+  color: white;
+
+  font-family: "Poppins", sans-serif;
+
+  font-size: 14px;
+  font-weight: 500;
+
+  cursor: pointer;
+
+  box-shadow:
+    0 8px 20px rgba(60, 141, 81, 0.25);
+
+  transition: all 0.2s ease;
+}
+
+.login-button:hover {
+  background: #327743;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 10px 25px rgba(60, 141, 81, 0.3);
+}
+
+.login-button:active {
+  transform: translateY(0);
+}
+
+
+/* =========================
+   FOOTER
+========================= */
+
+.login-footer {
+  margin-top: 25px;
+
+  text-align: center;
+
+  font-size: 11px;
+  font-weight: 400;
+
+  color: #6b7280;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+
+  .login-container {
+    display: block;
+
+    overflow-y: auto;
+  }
+
+  .login-image-section {
+    display: none;
+  }
+
+  .login-form-section {
+    width: 100%;
+    min-height: 100vh;
+
+    padding: 25px;
+  }
+}
+
+
+/* =========================
+   MOBILE
+========================= */
+
+@media (max-width: 450px) {
+
+  .login-form-section {
+    padding: 20px;
+  }
+
+  .login-card {
+    padding: 30px 24px;
+
+    border-radius: 20px;
+  }
+
+  .login-card h2 {
+    font-size: 26px;
+  }
+
+  .login-description {
+    font-size: 12px;
+  }
+
+  .input-box {
+    height: 48px;
+  }
+
+  .login-button {
+    height: 48px;
+  }
+}
